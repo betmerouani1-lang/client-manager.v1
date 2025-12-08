@@ -1,0 +1,31 @@
+{
+  "name": "bet-merouani-tray",
+  "version": "1.0.0",
+  "main": "main.js",
+  "description": "Tray app to manage BET.Merouani Manager services",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --dir"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "^29.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.betmerouani.tray",
+    "productName": "BET.Merouani Tray",
+    "win": {
+      "target": "dir",
+      "icon": "icon.ico"
+    },
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "icon.ico"
+    ],
+    "asar": false
+  }
+}

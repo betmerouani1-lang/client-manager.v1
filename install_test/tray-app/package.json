@@ -1,0 +1,12 @@
+{
+  "name": "bet-merouani-tray",
+  "version": "1.0.0",
+  "main": "main.js",
+  "description": "Tray app to manage BET.Merouani Manager webapp services.",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^29.0.0"
+  }
+}

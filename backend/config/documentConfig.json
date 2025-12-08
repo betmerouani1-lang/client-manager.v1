@@ -1,0 +1,19 @@
+{
+  "documentTypes": [
+    "Lettre de réserve",
+    "Notification",
+    "Demande d'autorisation",
+    "Réponse administration",
+    "Certificat",
+    "Rapport"
+  ],
+  "administrationSources": [
+    "APC",
+    "DUC",
+    "Wilaya",
+    "Direction de l'Urbanisme",
+    "Protection Civile",
+    "Sonelgaz",
+    "ADE"
+  ]
+}

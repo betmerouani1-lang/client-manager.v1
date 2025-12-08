@@ -1,0 +1,19 @@
+{
+  "income": [
+    "Paiement client",
+    "Avance",
+    "Acompte",
+    "Solde final",
+    "Autre"
+  ],
+  "expense": [
+    "Matériaux",
+    "Main d'œuvre",
+    "Sous-traitance",
+    "Location équipement",
+    "Transport",
+    "Fournitures",
+    "Services",
+    "Autre"
+  ]
+}

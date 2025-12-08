@@ -1,0 +1,40 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Build outputs
+dist/
+build/
+frontend/build/
+backend/build/
+
+# Logs and test outputs
+*.log
+*.txt
+output.log
+frontend/output.log
+backend/output.log
+frontend/cypress-output.txt
+frontend/cypress_output.txt
+frontend/integration_test_output.txt
+frontend/results.json
+frontend/test_output.txt
+
+# Cypress
+cypress/screenshots/
+cypress/videos/
+frontend/cypress/screenshots/
+frontend/cypress/videos/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+# .env
+# frontend/.env
+# backend/.env
+
+# VS Code
+.vscode/

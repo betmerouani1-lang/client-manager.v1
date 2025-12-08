@@ -1,0 +1,5 @@
+{
+  "_comment": "Storage path for project documents. Supports: relative paths, absolute paths (C:\\docs), or UNC paths (\\\\NAS\\share\\docs)",
+  "_migration": "To migrate to NAS: 1) Move files, 2) Update storagePath below, 3) Restart server. System auto-updates database paths.",
+  "storagePath": "uploads/documents"
+}

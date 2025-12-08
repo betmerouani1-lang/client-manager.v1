@@ -1,0 +1,403 @@
+Paiement en retard
+Salaire pour le cycle 01/12/2025 – 01/01/2026 est en retard.
+
+Montant dû : 150,000 DA<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BET.Merouani - Générateur de Licences</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+            color: white;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+            color: #a5b4fc;
+        }
+        h2 {
+            color: #c7d2fe;
+            font-size: 18px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .subtitle {
+            text-align: center;
+            color: #818cf8;
+            margin-bottom: 30px;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #c7d2fe;
+            font-weight: 500;
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid #4338ca;
+            border-radius: 8px;
+            background: rgba(30, 27, 75, 0.8);
+            color: white;
+            font-size: 16px;
+            margin-bottom: 15px;
+            font-family: 'Consolas', monospace;
+            text-transform: uppercase;
+        }
+        input[type="text"]::placeholder {
+            color: #6366f1;
+            text-transform: none;
+        }
+        input[type="text"]:focus {
+            outline: none;
+            border-color: #818cf8;
+        }
+        button {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-bottom: 10px;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #8b5cf6, #6366f1);
+            color: white;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #a78bfa, #818cf8);
+            transform: translateY(-2px);
+        }
+        .btn-secondary {
+            background: linear-gradient(135deg, #059669, #10b981);
+            color: white;
+        }
+        .btn-secondary:hover {
+            background: linear-gradient(135deg, #10b981, #34d399);
+            transform: translateY(-2px);
+        }
+        .btn-copy {
+            background: #4338ca;
+            color: white;
+            padding: 8px 16px;
+            width: auto;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .result {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 20px;
+            display: none;
+        }
+        .result.show {
+            display: block;
+        }
+        .result-label {
+            color: #a5b4fc;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+        .result-value {
+            font-family: 'Consolas', monospace;
+            font-size: 24px;
+            color: #22c55e;
+            letter-spacing: 2px;
+            word-break: break-all;
+        }
+        .info {
+            background: rgba(99, 102, 241, 0.2);
+            border-left: 4px solid #6366f1;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 0 8px 8px 0;
+        }
+        .info p {
+            color: #c7d2fe;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .warning {
+            background: rgba(245, 158, 11, 0.2);
+            border-left: 4px solid #f59e0b;
+        }
+        .success-msg {
+            color: #22c55e;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+        .divider {
+            height: 1px;
+            background: rgba(255, 255, 255, 0.2);
+            margin: 30px 0;
+        }
+        .tabs {
+            display: flex;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .tab {
+            flex: 1;
+            padding: 12px;
+            background: rgba(67, 56, 202, 0.3);
+            border: none;
+            color: #c7d2fe;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        .tab:first-child {
+            border-radius: 8px 0 0 8px;
+        }
+        .tab:last-child {
+            border-radius: 0 8px 8px 0;
+        }
+        .tab.active {
+            background: #6366f1;
+            color: white;
+        }
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>🔑 BET.Merouani</h1>
+            <p class="subtitle">Générateur de Licences</p>
+            
+            <div class="tabs">
+                <button class="tab active" onclick="showTab('machine')">Licence Machine</button>
+                <button class="tab" onclick="showTab('dongle')">Licence Dongle</button>
+            </div>
+
+            <!-- Machine License Tab -->
+            <div id="machine-tab" class="tab-content active">
+                <label for="machineId">ID Machine du Client:</label>
+                <input type="text" id="machineId" placeholder="BM-XXXX-XXXX-XXXX" maxlength="17">
+                
+                <button class="btn-primary" onclick="generateMachineKey()">
+                    🔐 Générer Clé de Licence
+                </button>
+
+                <div id="machine-result" class="result">
+                    <div class="result-label">Clé de Licence Générée:</div>
+                    <div class="result-value" id="machineKey"></div>
+                    <button class="btn-copy" onclick="copyKey('machineKey')">📋 Copier</button>
+                    <div id="machine-copy-msg" class="success-msg"></div>
+                </div>
+
+                <div class="info">
+                    <p>
+                        <strong>Instructions:</strong><br>
+                        1. Le client vous donne son ID Machine (format: BM-XXXX-XXXX-XXXX)<br>
+                        2. Entrez l'ID ci-dessus et générez la clé<br>
+                        3. Envoyez la clé au client pour activation
+                    </p>
+                </div>
+            </div>
+
+            <!-- Dongle License Tab -->
+            <div id="dongle-tab" class="tab-content">
+                <button class="btn-secondary" onclick="generateDongleKey()">
+                    🔌 Générer Clé Dongle Universelle
+                </button>
+
+                <div id="dongle-result" class="result">
+                    <div class="result-label">Clé Dongle Universelle:</div>
+                    <div class="result-value" id="dongleKey"></div>
+                    <button class="btn-copy" onclick="copyKey('dongleKey')">📋 Copier</button>
+                    <div id="dongle-copy-msg" class="success-msg"></div>
+                </div>
+
+                <div class="info warning">
+                    <p>
+                        <strong>⚠️ Attention:</strong><br>
+                        La clé dongle est universelle et fonctionne sur n'importe quelle machine.<br>
+                        À utiliser uniquement pour les licences sur clé USB physique.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📊 Historique des Licences</h2>
+            <div id="history"></div>
+            <button class="btn-copy" onclick="clearHistory()" style="margin-top: 15px; background: #dc2626;">
+                🗑️ Effacer l'historique
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Same secret as in backend/utils/license.js - MUST MATCH!
+        const LICENSE_SECRET = 'BETMerouani2024SecretKey!@#';
+
+        // Simple SHA-256 hash function
+        async function sha256(message) {
+            const msgBuffer = new TextEncoder().encode(message);
+            const hashBuffer = await crypto.subtle.digest('SHA-256', msgBuffer);
+            const hashArray = Array.from(new Uint8Array(hashBuffer));
+            return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+        }
+
+        // Generate license key for machine ID
+        async function generateLicenseKey(machineId, isDongle = false) {
+            const prefix = isDongle ? 'DGLE' : 'MACH';
+            const data = isDongle ? 'DONGLE-LICENSE' : machineId;
+
+            const hash = await sha256(data + LICENSE_SECRET + 'LICENSE-KEY');
+            const shortHash = hash.substring(0, 12).toUpperCase();
+
+            return `${prefix}-${shortHash.substring(0, 4)}-${shortHash.substring(4, 8)}-${shortHash.substring(8, 12)}`;
+        }
+
+        // Tab switching
+        function showTab(tab) {
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            
+            document.querySelector(`.tab:nth-child(${tab === 'machine' ? 1 : 2})`).classList.add('active');
+            document.getElementById(`${tab}-tab`).classList.add('active');
+        }
+
+        // Generate machine key
+        async function generateMachineKey() {
+            const machineId = document.getElementById('machineId').value.toUpperCase().trim();
+            
+            if (!machineId.match(/^BM-[A-Z0-9]{4}-[A-Z0-9]{4}-[A-Z0-9]{4}$/)) {
+                alert('Format invalide!\n\nL\'ID Machine doit être au format:\nBM-XXXX-XXXX-XXXX');
+                return;
+            }
+
+            const key = await generateLicenseKey(machineId, false);
+            document.getElementById('machineKey').textContent = key;
+            document.getElementById('machine-result').classList.add('show');
+            
+            addToHistory('Machine', machineId, key);
+        }
+
+        // Generate dongle key
+        async function generateDongleKey() {
+            const key = await generateLicenseKey(null, true);
+            document.getElementById('dongleKey').textContent = key;
+            document.getElementById('dongle-result').classList.add('show');
+            
+            addToHistory('Dongle', 'Universal', key);
+        }
+
+        // Copy key to clipboard
+        function copyKey(elementId) {
+            const key = document.getElementById(elementId).textContent;
+            navigator.clipboard.writeText(key).then(() => {
+                const msgId = elementId.replace('Key', '-copy-msg');
+                const msgEl = document.getElementById(msgId);
+                msgEl.textContent = '✅ Copié!';
+                setTimeout(() => { msgEl.textContent = ''; }, 2000);
+            });
+        }
+
+        // History management
+        function addToHistory(type, machineId, key) {
+            const history = JSON.parse(localStorage.getItem('licenseHistory') || '[]');
+            history.unshift({
+                type,
+                machineId,
+                key,
+                date: new Date().toLocaleString('fr-FR')
+            });
+            // Keep only last 20 entries
+            if (history.length > 20) history.pop();
+            localStorage.setItem('licenseHistory', JSON.stringify(history));
+            renderHistory();
+        }
+
+        function renderHistory() {
+            const history = JSON.parse(localStorage.getItem('licenseHistory') || '[]');
+            const container = document.getElementById('history');
+            
+            if (history.length === 0) {
+                container.innerHTML = '<p style="color: #6366f1; text-align: center;">Aucune licence générée</p>';
+                return;
+            }
+
+            container.innerHTML = history.map(h => `
+                <div style="background: rgba(0,0,0,0.2); padding: 12px; border-radius: 8px; margin-bottom: 10px;">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                        <span style="color: ${h.type === 'Dongle' ? '#10b981' : '#8b5cf6'}; font-weight: 600;">${h.type}</span>
+                        <span style="color: #6366f1; font-size: 12px;">${h.date}</span>
+                    </div>
+                    <div style="color: #a5b4fc; font-size: 12px;">ID: ${h.machineId}</div>
+                    <div style="color: #22c55e; font-family: monospace; font-size: 14px;">${h.key}</div>
+                </div>
+            `).join('');
+        }
+
+        function clearHistory() {
+            if (confirm('Effacer tout l\'historique?')) {
+                localStorage.removeItem('licenseHistory');
+                renderHistory();
+            }
+        }
+
+        // Auto-format machine ID input
+        document.getElementById('machineId').addEventListener('input', function(e) {
+            let value = e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, '');
+            
+            // Auto-add BM- prefix
+            if (value.length > 0 && !value.startsWith('BM')) {
+                value = 'BM' + value;
+            }
+            
+            // Format with dashes
+            if (value.length > 2) {
+                value = value.substring(0, 2) + '-' + value.substring(2);
+            }
+            if (value.length > 7) {
+                value = value.substring(0, 7) + '-' + value.substring(7);
+            }
+            if (value.length > 12) {
+                value = value.substring(0, 12) + '-' + value.substring(12);
+            }
+            
+            e.target.value = value.substring(0, 17);
+        });
+
+        // Initialize
+        renderHistory();
+    </script>
+</body>
+</html>

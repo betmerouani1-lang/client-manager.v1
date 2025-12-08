@@ -1,0 +1,11 @@
+{
+    "name": "bet-merouani-portable-build",
+    "version": "1.0.0",
+    "description": "Build scripts for portable installer",
+    "scripts": {
+        "build:portable": "node scripts/build-portable.js",
+        "build:status": "node scripts/build-manager.js status",
+        "build:resume": "node scripts/build-manager.js resume",
+        "build:reset": "node scripts/build-manager.js reset"
+    }
+}

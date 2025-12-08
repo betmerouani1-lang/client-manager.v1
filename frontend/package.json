@@ -1,0 +1,123 @@
+{
+  "name": "bet-merouani-client-manager",
+  "version": "1.1.0",
+  "description": "BET.Merouani Client Manager - Gestion des clients et projets",
+  "author": "BET.Merouani",
+  "main": "electron/main.js",
+  "private": true,
+  "proxy": "http://localhost:5000",
+  "dependencies": {
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.8.0",
+    "@testing-library/react": "^16.3.0",
+    "auto-launch": "^5.0.6",
+    "file-saver": "^2.0.5",
+    "jspdf": "^3.0.3",
+    "jspdf-autotable": "^5.0.2",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-dropzone": "^14.3.8",
+    "react-router-dom": "^7.9.2",
+    "react-scripts": "5.0.1",
+    "react-toastify": "^11.0.5",
+    "twemoji": "^14.0.2",
+    "web-vitals": "^2.1.4",
+    "workbox-webpack-plugin": "^7.3.0",
+    "workbox-window": "^7.3.0",
+    "xlsx": "^0.18.5"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "start:backend": "cd ../backend && npm start",
+    "start:frontend": "react-scripts start",
+    "start:all": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "electron": "electron .",
+    "electron:dev": "concurrently \"npm run start:backend\" \"electron .\"",
+    "convert:icon": "node scripts/convert-icon.js",
+    "build:installer": "npm run convert:icon && npm run build && electron-builder",
+    "dist": "npm run build:installer",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@tailwindcss/postcss": "^4.1.13",
+    "@testing-library/user-event": "^14.6.1",
+    "autoprefixer": "^10.4.21",
+    "concurrently": "^9.2.1",
+    "electron": "^39.2.3",
+    "electron-builder": "^26.0.12",
+    "electron-squirrel-startup": "^1.0.1",
+    "eslint": "^8.57.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.4",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "jest-environment-jsdom": "^30.2.0",
+    "msw": "^2.11.6",
+    "playwright": "^1.57.0",
+    "png-to-ico": "^3.0.1",
+    "postcss": "^8.5.6",
+    "prettier": "^3.6.2",
+    "sharp": "^0.34.5",
+    "tailwindcss": "^3.4.13"
+  },
+  "build": {
+    "extends": null,
+    "appId": "com.betmerouani.clientmanager",
+    "productName": "BET.Merouani Client Manager",
+    "copyright": "Copyright © 2025 BET.Merouani",
+    "directories": {
+      "output": "dist",
+      "buildResources": "resources"
+    },
+    "files": [
+      "electron/**/*",
+      "package.json",
+      "!**/node_modules/fsevents/**/*"
+    ],
+    "extraResources": [
+      "backend/**",
+      "build/**"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "resources/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "BET.Merouani Client Manager",
+      "installerIcon": "resources/icon.ico",
+      "uninstallerIcon": "resources/icon.ico",
+      "installerHeader": "resources/icon.ico",
+      "installerHeaderIcon": "resources/icon.ico",
+      "license": false,
+      "runAfterFinish": true,
+      "artifactName": "clientmanager-setup.exe"
+    }
+  }
+}

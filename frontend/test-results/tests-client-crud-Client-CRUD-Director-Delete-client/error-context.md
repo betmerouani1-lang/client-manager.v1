@@ -1,0 +1,250 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - region "Notifications Alt+T"
+  - generic [ref=e4]:
+    - region "Notifications Alt+T"
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - button "← Retour" [ref=e7] [cursor=pointer]
+        - heading "✨ Clients" [level=1] [ref=e8]
+        - button "🏠 Accueil" [ref=e9] [cursor=pointer]
+      - generic [ref=e10]:
+        - button "✨ + Ajouter un client" [ref=e11] [cursor=pointer]
+        - textbox "Rechercher des clients..." [ref=e12]
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - generic [ref=e15]: Nom
+          - generic [ref=e16]: Téléphone
+          - generic [ref=e17]: Email
+          - generic [ref=e18]: Wilaya
+          - generic [ref=e19]: Projets
+          - generic [ref=e20]: Total
+          - generic [ref=e21]: Crédit
+          - generic [ref=e22]: Actions
+        - generic [ref=e23]:
+          - generic [ref=e24]:
+            - generic [ref=e25]: AHMED TESTINDIVIDUAL
+            - generic [ref=e26]: "0611223344"
+            - generic [ref=e27]: ahmed.test@individual.com
+            - generic [ref=e28]: mila
+            - generic [ref=e29]: "1"
+            - generic [ref=e30]: 500,000 DA
+            - generic [ref=e31]: 500,000 DA
+            - generic [ref=e32]:
+              - button "✏️ Modifier" [ref=e33] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e34] [cursor=pointer]
+          - generic [ref=e35]:
+            - generic [ref=e36]: ALI BENALI
+            - generic [ref=e37]: "0555123456"
+            - generic [ref=e38]: —
+            - generic [ref=e39]: mila
+            - generic [ref=e40]: "6"
+            - generic [ref=e41]: 91,000 DA
+            - generic [ref=e42]: 60,050 DA
+            - generic [ref=e43]:
+              - button "✏️ Modifier" [ref=e44] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e45] [cursor=pointer]
+          - generic [ref=e46]:
+            - generic [ref=e47]: BILAL SALHI
+            - generic [ref=e48]: "0772412966"
+            - generic [ref=e49]: salhi_bilal@hotmail.fr
+            - generic [ref=e50]: alger
+            - generic [ref=e51]: "3"
+            - generic [ref=e52]: 165,000 DA
+            - generic [ref=e53]: 149,000 DA
+            - generic [ref=e54]:
+              - button "✏️ Modifier" [ref=e55] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e56] [cursor=pointer]
+          - generic [ref=e57]:
+            - generic [ref=e58]: BRAHIM CHAMP
+            - generic [ref=e59]: "0771067255"
+            - generic [ref=e60]: brchamp@gmail.com
+            - generic [ref=e61]: tindouf
+            - generic [ref=e62]: "1"
+            - generic [ref=e63]: 150,000 DA
+            - generic [ref=e64]: 140,000 DA
+            - generic [ref=e65]:
+              - button "✏️ Modifier" [ref=e66] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e67] [cursor=pointer]
+          - generic [ref=e68]:
+            - generic [ref=e69]: BRAHIM REGUIG
+            - generic [ref=e70]: "0541000414"
+            - generic [ref=e71]: —
+            - generic [ref=e72]: —
+            - generic [ref=e73]: "6"
+            - generic [ref=e74]: 91,100 DA
+            - generic [ref=e75]: 87,050 DA
+            - generic [ref=e76]:
+              - button "✏️ Modifier" [ref=e77] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e78] [cursor=pointer]
+          - generic [ref=e79]:
+            - generic [ref=e80]: BRAHOM REGUIG
+            - generic [ref=e81]: "0777984674"
+            - generic [ref=e82]: —
+            - generic [ref=e83]: —
+            - generic [ref=e84]: "1"
+            - generic [ref=e85]: 20,000 DA
+            - generic [ref=e86]: 20,000 DA
+            - generic [ref=e87]:
+              - button "✏️ Modifier" [ref=e88] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e89] [cursor=pointer]
+          - generic [ref=e90]:
+            - generic [ref=e91]: CLIENT1764147004657 TEST
+            - generic [ref=e92]: "0555123456"
+            - generic [ref=e93]: test1764147004657@example.com
+            - generic [ref=e94]: Alger
+            - generic [ref=e95]: "0"
+            - generic [ref=e96]: 0 DA
+            - generic [ref=e97]: 0 DA
+            - generic [ref=e98]:
+              - button "✏️ Modifier" [ref=e99] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e100] [cursor=pointer]
+          - generic [ref=e101]:
+            - generic [ref=e102]: CLIENT1764147353106 TEST
+            - generic [ref=e103]: "0555123456"
+            - generic [ref=e104]: test1764147353106@example.com
+            - generic [ref=e105]: Alger
+            - generic [ref=e106]: "0"
+            - generic [ref=e107]: 0 DA
+            - generic [ref=e108]: 0 DA
+            - generic [ref=e109]:
+              - button "✏️ Modifier" [ref=e110] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e111] [cursor=pointer]
+          - generic [ref=e112]:
+            - generic [ref=e113]: CLIENT1764147570893 TEST
+            - generic [ref=e114]: "0555123456"
+            - generic [ref=e115]: test1764147570893@example.com
+            - generic [ref=e116]: Alger
+            - generic [ref=e117]: "0"
+            - generic [ref=e118]: 0 DA
+            - generic [ref=e119]: 0 DA
+            - generic [ref=e120]:
+              - button "✏️ Modifier" [ref=e121] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e122] [cursor=pointer]
+          - generic [ref=e123]:
+            - generic [ref=e124]: CLIENT1764147788060 TEST
+            - generic [ref=e125]: "0555123456"
+            - generic [ref=e126]: test1764147788060@example.com
+            - generic [ref=e127]: Alger
+            - generic [ref=e128]: "0"
+            - generic [ref=e129]: 0 DA
+            - generic [ref=e130]: 0 DA
+            - generic [ref=e131]:
+              - button "✏️ Modifier" [ref=e132] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e133] [cursor=pointer]
+          - generic [ref=e134]:
+            - generic [ref=e135]: CLIENT1764147998085 TEST
+            - generic [ref=e136]: "0555123456"
+            - generic [ref=e137]: test1764147998085@example.com
+            - generic [ref=e138]: Alger
+            - generic [ref=e139]: "0"
+            - generic [ref=e140]: 0 DA
+            - generic [ref=e141]: 0 DA
+            - generic [ref=e142]:
+              - button "✏️ Modifier" [ref=e143] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e144] [cursor=pointer]
+          - generic [ref=e145]:
+            - generic [ref=e146]: CLIENT1764177894236 TEST
+            - generic [ref=e147]: "0555123456"
+            - generic [ref=e148]: test1764177894236@example.com
+            - generic [ref=e149]: Alger
+            - generic [ref=e150]: "1"
+            - generic [ref=e151]: 5,000,000 DA
+            - generic [ref=e152]: 4,943,000 DA
+            - generic [ref=e153]:
+              - button "✏️ Modifier" [ref=e154] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e155] [cursor=pointer]
+          - generic [ref=e156]:
+            - generic [ref=e157]: CLIENT1764177956780 TEST
+            - generic [ref=e158]: "0555123456"
+            - generic [ref=e159]: test1764177956780@example.com
+            - generic [ref=e160]: Alger
+            - generic [ref=e161]: "0"
+            - generic [ref=e162]: 0 DA
+            - generic [ref=e163]: 0 DA
+            - generic [ref=e164]:
+              - button "✏️ Modifier" [ref=e165] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e166] [cursor=pointer]
+          - generic [ref=e167]:
+            - generic [ref=e168]: CLIENT1764178011148 TEST
+            - generic [ref=e169]: "0555123456"
+            - generic [ref=e170]: test1764178011148@example.com
+            - generic [ref=e171]: Alger
+            - generic [ref=e172]: "0"
+            - generic [ref=e173]: 0 DA
+            - generic [ref=e174]: 0 DA
+            - generic [ref=e175]:
+              - button "✏️ Modifier" [ref=e176] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e177] [cursor=pointer]
+          - generic [ref=e178]:
+            - generic [ref=e179]: CLIENT1764178095085 TEST
+            - generic [ref=e180]: "0555123456"
+            - generic [ref=e181]: test1764178095085@example.com
+            - generic [ref=e182]: Alger
+            - generic [ref=e183]: "0"
+            - generic [ref=e184]: 0 DA
+            - generic [ref=e185]: 0 DA
+            - generic [ref=e186]:
+              - button "✏️ Modifier" [ref=e187] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e188] [cursor=pointer]
+          - generic [ref=e189]:
+            - generic [ref=e190]: CLIENT1764178192656 TEST
+            - generic [ref=e191]: "0555123456"
+            - generic [ref=e192]: test1764178192656@example.com
+            - generic [ref=e193]: Alger
+            - generic [ref=e194]: "0"
+            - generic [ref=e195]: 0 DA
+            - generic [ref=e196]: 0 DA
+            - generic [ref=e197]:
+              - button "✏️ Modifier" [ref=e198] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e199] [cursor=pointer]
+          - generic [ref=e200]:
+            - generic [ref=e201]: CLIENT1764179004068 TEST
+            - generic [ref=e202]: "0555123456"
+            - generic [ref=e203]: test1764179004068@example.com
+            - generic [ref=e204]: Alger
+            - generic [ref=e205]: "0"
+            - generic [ref=e206]: 0 DA
+            - generic [ref=e207]: 0 DA
+            - generic [ref=e208]:
+              - button "✏️ Modifier" [ref=e209] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e210] [cursor=pointer]
+          - generic [ref=e211]:
+            - generic [ref=e212]: CLIENT1764179229516 TEST
+            - generic [ref=e213]: "0555123456"
+            - generic [ref=e214]: test1764179229516@example.com
+            - generic [ref=e215]: Alger
+            - generic [ref=e216]: "0"
+            - generic [ref=e217]: 0 DA
+            - generic [ref=e218]: 0 DA
+            - generic [ref=e219]:
+              - button "✏️ Modifier" [ref=e220] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e221] [cursor=pointer]
+          - generic [ref=e222]:
+            - generic [ref=e223]: CLIENT1764313513842 TEST
+            - generic [ref=e224]: "0555123456"
+            - generic [ref=e225]: test1764313513842@example.com
+            - generic [ref=e226]: Alger
+            - generic [ref=e227]: "0"
+            - generic [ref=e228]: 0 DA
+            - generic [ref=e229]: 0 DA
+            - generic [ref=e230]:
+              - button "✏️ Modifier" [ref=e231] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e232] [cursor=pointer]
+          - generic [ref=e233]:
+            - generic [ref=e234]: CLIENT1764320212171 TEST
+            - generic [ref=e235]: "0555123456"
+            - generic [ref=e236]: test1764320212171@example.com
+            - generic [ref=e237]: Alger
+            - generic [ref=e238]: "0"
+            - generic [ref=e239]: 0 DA
+            - generic [ref=e240]: 0 DA
+            - generic [ref=e241]:
+              - button "✏️ Modifier" [ref=e242] [cursor=pointer]
+              - button "🗑️ Supprimer" [ref=e243] [cursor=pointer]
+      - generic [ref=e244]:
+        - button "1" [ref=e245] [cursor=pointer]
+        - button "2" [ref=e246] [cursor=pointer]
+```

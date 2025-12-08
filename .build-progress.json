@@ -1,0 +1,16 @@
+{
+  "buildStarted": null,
+  "currentPhase": null,
+  "completedSteps": [],
+  "buildDirectory": "c:\\project-manager-build",
+  "phases": {
+    "1-setup": { "name": "Setup Build Environment", "status": "not-started", "steps": [] },
+    "2-download-runtimes": { "name": "Download Runtimes", "status": "not-started", "steps": [] },
+    "3-prepare-backend": { "name": "Prepare Backend", "status": "not-started", "steps": [] },
+    "4-prepare-frontend": { "name": "Prepare Frontend", "status": "not-started", "steps": [] },
+    "5-create-launchers": { "name": "Create Launchers", "status": "not-started", "steps": [] },
+    "6-build-installer": { "name": "Build Installer", "status": "not-started", "steps": [] },
+    "7-testing": { "name": "Testing", "status": "not-started", "steps": [] }
+  },
+  "notes": "Build directory is separate from source to avoid touching original files"
+}

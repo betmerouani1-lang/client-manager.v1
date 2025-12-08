@@ -1,0 +1,92 @@
+// client-manager/routes/authRoutes.js
+const express = require('express');
+const bcrypt = require('bcrypt');
+const jwt = require('jsonwebtoken');
+const path = require('path');
+const rateLimit = require('express-rate-limit');
+const { getAppPath, paths } = require('../utils/paths');
+// ✅ Find architect by firstName (case-insensitive)
+const architect = await Architect.findOne({
+  firstName: { $regex: new RegExp(`^${firstName}$`, 'i') } // ✅ Exact match, case-insensitive
+});
+
+if (architect && architect.password) {
+  const isMatch = await bcrypt.compare(password, architect.password);
+  if (isMatch) {
+    // ✅ Construct full name using firstName and lastName
+    const fullName = [architect.firstName, architect.lastName]
+      .filter(part => part && typeof part === 'string' && part.trim() !== '')
+      .join(' ')
+      .trim() || 'Architect';
+
+    // ✅ Include firstName in JWT payload (for ArchitectDashboard.jsx)
+    const token = jwt.sign(
+      {
+        role: 'architect',
+        id: architect._id.toString(),
+        firstName: architect.firstName, // ✅ Critical for dashboard greeting
+        name: fullName // Keep for backward compatibility if needed
+      },
+      process.env.JWT_SECRET,
+      { expiresIn: '24h' } // Token expires after 24 hours
+    );
+
+    return res.json({
+      token,
+      role: 'architect',
+      firstName: architect.firstName, // ✅ Return firstName
+      name: fullName, // Keep for frontend compatibility
+      id: architect._id
+    });
+  }
+}
+    }
+
+// 🔹 Director login: password only (no firstName)
+if (password && !firstName) {
+  if (!process.env.ADMIN_PASSWORD_HASH) {
+    return res.status(500).json({ error: "Admin password not configured" });
+  }
+
+  const isMatch = await bcrypt.compare(password, process.env.ADMIN_PASSWORD_HASH);
+  if (isMatch) {
+    const token = jwt.sign(
+      {
+        role: 'admin',
+        name: 'Director'
+      },
+      process.env.JWT_SECRET,
+      { expiresIn: '24h' }
+    );
+
+    return res.json({
+      token,
+      role: 'admin',
+      name: 'Director'
+    });
+  }
+}
+
+// ❌ Invalid credentials
+return res.status(401).json({ error: "Invalid credentials" });
+
+  } catch (err) {
+  console.error("Login error:", err);
+  return res.status(500).json({ error: "Server error during login" });
+}
+});
+
+// GET /auth/verify
+router.get('/verify', authenticate, (req, res) => {
+  res.json({
+    valid: true,
+    user: {
+      id: req.user.id,
+      role: req.user.role,
+      firstName: req.user.firstName, // ✅ Include firstName
+      name: req.user.name // Keep for compatibility
+    }
+  });
+});
+
+module.exports = router;
